@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Articles – Kenya Writers Hub</title>
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">Kenya Writers Hub</div>
+        <div class="menu-toggle">&#9776;</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="writers.html">Writers</a></li>
+                <li><a href="articles.html" class="active">Articles</a></li>
+                <li><a href="opportunities.html">Opportunities</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="section">
+        <h2>Latest pieces</h2>
+        <p class="section-intro">Sample layout for stories and articles. Later, this can be powered by a database or
+            CMS.</p>
+
+        <div class="grid">
+            <div class="card">
+                <div class="article-meta">By Wanjiku N. • Poetry • 4 min read</div>
+                <h3>Matatu Windows at Dusk</h3>
+                <p>A poem tracing the small, fleeting moments witnessed on the evening commute through Nairobi.</p>
+                <a href="#" class="btn btn-primary" style="margin-top:10px;">Read</a>
+            </div>
+
+            <div class="card">
+                <div class="article-meta">By Brian O. • Fiction • 8 min read</div>
+                <h3>The Last Cyber in Umoja</h3>
+                <p>In a fully digital future, one stubborn cybercafé owner refuses to close shop.</p>
+                <a href="#" class="btn btn-primary" style="margin-top:10px;">Read</a>
+            </div>
+
+            <div class="card">
+                <div class="article-meta">By Fatma A. • Essay • 6 min read</div>
+                <h3>On Growing Up Between Languages</h3>
+                <p>A reflection on Swahili, English, mother tongues, and what it means to belong.</p>
+                <a href="#" class="btn btn-primary" style="margin-top:10px;">Read</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <span>© <span id="year"></span> Kenya Writers Hub</span>
+        <span>Imagine this page connected to a real database of stories.</span>
+    </footer>
+
+    <script src="assets/script.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
